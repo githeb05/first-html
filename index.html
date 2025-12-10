@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first html page</title>
+    <style>
+        /*internal style*/
+        h1{
+            padding:20px;
+            border:2px solid yellowgreen;
+        }
+    </style>
+    <!-- inter font from google -->
+     <link rel="stylesheet" href="style.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+    <header>
+        <!-- inline style -->
+        <h1 style="color:#540863; background:#EFE9E3">welcome to saintgits</h1>
+    </header>
+
+<!-- navigation -->
+    <nav>
+        <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+
+    <main>
+        <h2 class="sub-text ">Important html tags</h2>
+    <article>
+        <section>
+            <p id="main-para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, quidem libero dolore soluta tempore pariatur illum officia. Animi deserunt fugiat soluta, doloremque tenetur nihil ratione, esse harum corrupti nostrum non!
+
+        </p>
+<!-- unordered list -->
+        <ul>
+        <li>header</li>
+        <li>footer</li>
+        <li>nav</li>
+        </ul>
+        <!-- ordred -->
+         <ol>
+            <li>aside</li>
+            <li>figure</li>
+            <li>section</li>
+            <li>main</li>
+         </ol>
+
+        </section>
+        <figure>
+            <img src="images/R.jpg" alt=""width="500">
+            <figcaption>Scenery</figcaption>
+        </figure>
+    </article>
+
+
+
+    <article>
+        <h2 class="sub-text ">useful link</h2>
+        <section>
+            <ul>
+                <li><a href="https://www.google.com/" target="_blank"><img src="https://tse1.mm.bing.net/th/id/OIP.bGlzDIf5po18EXr1IuFuUgAAAA?cb=ucfimg2&ucfimg=1&w=165&h=180&rs=1&pid=ImgDetMain&o=7&rm=3" alt="" width="50"></a></li>
+                <li><a href="https://www.amazon.in" target="_blank">amazon</a></li>
+            </ul>
+        </section>
+    </article>
+
+
+    <article>
+        <form >
+            <fieldset>
+            <legend><h4>registration form</h4></legend>
+            <div>
+                <label for="name">Name:</label>
+                <input type="text"  id="name" required>
+            </div>
+            <br>
+            <div>
+                <label for="email">Email:</label>
+                <input type="email"  id="email" required >
+            
+        </div>
+        <br>
+
+        <div>
+            <label for="password">password:</label>
+            <input type="password"  id="password" required >
+    </div>
+    <br>
+
+    <div>
+        <label for="number">phone:</label>
+        <input type="number"  id="number" required >
+</div>
+<br>
+
+<div>
+    <label for="name">departement:</label>
+    <select name="departement" id="departement">
+        <option value="ECE">ECE</option>
+        <option value="ER">ER</option>
+        <option value="CS">CS</option>
+    </select>
+</div>
+<br>
+
+<fieldset>
+    <legend>Select your gender:</legend>
+    <p>
+        <input type="radio" name="gender" id="female" value="female">
+        <label for="female">female</label>
+    </p>
+
+    <p>
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="male">male</label>
+    </p>
+</fieldset>
+</fieldset>
+
+<button type="submit">Submit</button>
+
+
+    
+
+        </form>
+    </article>
+
+
+</main>
+
+
+
+    
+    
+</body>
+</html>

@@ -1,0 +1,73 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Playfair Display", serif;
+}
+
+
+:root{
+    --color-primary:#D9CFC7;
+}
+
+
+h1{
+    margin-bottom: 20px;
+}
+
+.sub-text{
+    text-decoration: underline;
+    font-style: italic;
+    text-align: center;
+    color: #92487A;
+    margin-bottom: 20px;
+
+}
+
+#main-para{
+    line-height:1.7;
+    font-size: 24px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    color: darkslategray;
+    margin-bottom: 20px;
+}
+ ul li{
+   text-decoration: underline;
+   margin-left: 20px;
+ }
+
+ ol li{
+    text-decoration: underline;
+    margin-left: 20px;
+ }
+
+ img{
+    border-radius: 30%;
+    
+ }
+
+ nav ul{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+ }
+
+ nav ul li{
+   list-style: none;
+   text-decoration: none;
+   
+ }
+
+ nav ul li a{
+    text-decoration: none;
+     color:var(--color-primary);
+ }
+
+
+
+
+ 
